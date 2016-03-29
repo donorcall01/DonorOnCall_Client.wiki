@@ -20,7 +20,7 @@ The body is expected to be `x-www-form-urlencoded`.Email and password are base64
     "access_token": "7ffab40dccdec42f6040fa927fdd05a4",
     "user_id": "Apxxxxxxxxxxxxxxx",
     "email": "user@email.com",
-    "user_type":"donro/recipient"
+    "user_type":"donor/recipient"
 }
 ```
 

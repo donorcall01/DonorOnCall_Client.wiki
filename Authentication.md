@@ -3,7 +3,7 @@
 
 The authentication API is used to login users into DonorOnCall. 
 
-##### Endpoint 
+##### Login 
 
 `POST http://app.donoroncall.com/api/login`
 
@@ -31,3 +31,6 @@ The body is expected to be `x-www-form-urlencoded`.Email and password are base64
 "error_message":"Unable to authenticate wrong email and pwd "
 }
 ```
+##### Logout 
+
+`POST http://app.donoroncall.com/api/logout`

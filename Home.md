@@ -1,2 +1,4 @@
-Donor on Call is an android app that helps people who need blood to request for Blood.
+#### List of Api's Required in client side 
 
+
+[Authentication](https://github.com/donorcall01/DonorOnCall_Client/wiki/Authentication)
